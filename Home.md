@@ -1,0 +1,11 @@
+Welcome to the euphony.js wiki!
+
+### Chrome SharedArrayBuffer issue
+Reference: https://developer.chrome.com/blog/enabling-shared-array-buffer/  
+1) Request a token for your origin.  
+https://developer.chrome.com/origintrials/#/view_trial/303992974847508481
+
+2) Add the token to your pages. There are two ways to do that:
+Add a <meta> tag to the head of each page. For example, this may look something like: <meta http-equiv="origin-trial" content="TOKEN_GOES_HERE">
+If you can configure your server, you can also add the token using an Origin-Trial HTTP header. The resulting response header should look something like: Origin-Trial: TOKEN_GOES_HERE
+  
